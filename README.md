@@ -5,7 +5,7 @@ PL Analytics Dashboard | Power BI
 An end-to-end IPL Analytics Dashboard built 
 using Python for data cleaning and Power BI 
 for visualization, analyzing 18 seasons of 
-IPL data from 2008 to 2026.
+IPL data from 2008 to 2025.
 
 ---
 
@@ -26,7 +26,7 @@ IPL data from 2008 to 2026.
 - **Original Rows:** 2,83,678 (ball-by-ball)
 - **After Cleaning:** 2,74,010 rows
 - **Duplicates Removed:** 9,668 rows
-- **Seasons:** 2008 – 2026 (18 seasons)
+- **Seasons:** 2008 – 2025 (18 seasons)
 
 ---
 
@@ -101,6 +101,4 @@ ipl_bowling  (Bowling Stats - Standalone)
 - 🎯 **65%** teams choose to Field after winning toss
 - 📈 Run scoring has increased significantly post 2020
 - 💥 **14,122** Sixes hit across all seasons
-ktha**
-- LinkedIn: [your linkedin link]
-- GitHub: [your github link]
+
